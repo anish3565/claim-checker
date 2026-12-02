@@ -1,0 +1,7 @@
+{
+  "reference": "Customers can request refunds within 30 days of purchase. Refunds are processed within 5 business days. Digital gift cards are non-refundable.",
+  "answer": "The company offers free international shipping.",
+  "expected": [
+    "unsupported"
+  ]
+}
